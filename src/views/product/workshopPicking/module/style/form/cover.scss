@@ -1,0 +1,534 @@
+/* 
+  element 覆盖样式
+*/
+
+
+#work_sheet {
+  .el-input.is-disabled .el-input__inner {
+    color: #444949;
+    cursor: text;
+  }
+
+  .el-dialog {
+    height: 962px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-height: calc(100% - 30px);
+    max-width: calc(100% - 30px);
+
+    .el-dialog__body {
+      overflow: auto !important;
+      flex: 1;
+      padding: 9px 6px 8px 10px;
+      background-color: #eee;
+    }
+
+    .el-dialog__header {
+      padding: 0;
+      padding-bottom: 0;
+
+      .el-dialog__headerbtn {
+        top: 14px;
+        right: 12px;
+        display: none;
+      }
+    }
+
+    #el_date {
+      .el-input__prefix {
+        display: none;
+      }
+
+      .el-input__suffix {
+        right: -5px;
+        top: 1px;
+      }
+
+      .el-date-editor.el-input,
+      .el-date-editor.el-input__inner {
+        width: unset;
+      }
+
+      .el-input--mini .el-input__inner {
+        height: unset;
+        padding-left: 3px;
+        border: none;
+        font-size: 12px;
+      }
+    }
+
+
+
+    #base_item {
+      .el-input--mini .el-input__inner {
+        height: 22px;
+        line-height: 22px;
+        background: transparent;
+        border: none;
+        padding: 0 3px;
+      }
+
+      .el-input--mini .el-input__icon {
+        line-height: 22px;
+      }
+
+      /* #size{
+          .el-input--mini .el-input__inner{
+            text-align: center;
+          }
+        } */
+    }
+
+    .el-select .el-input .el-select__caret {
+      font-size: 12px;
+      color: #292a2b;
+    }
+
+    #pro_sel_box {
+      .el-input--mini .el-input__inner {
+        height: 19px;
+        border: none;
+      }
+
+      .el-input__suffix {
+        top: 1px;
+      }
+
+      .el-input--mini .el-input__icon {
+        line-height: 20px;
+      }
+
+      .el-select .el-input .el-select__caret {
+        font-size: 12px;
+      }
+    }
+
+    #book {
+      .el-input--mini .el-input__inner {
+        padding: 0 4px !important;
+        line-height: 19px;
+        height: 19px;
+        border-radius: 2px;
+        border: solid 1px rgba(84, 126, 198, .26);
+      }
+    }
+
+    #pack_info_item {
+      .el-input--mini .el-input__inner {
+        line-height: 19px;
+        height: 19px;
+        border-radius: 2px;
+        border: solid 1px rgba(84, 126, 198, 0.26);
+      }
+
+      .el-input--mini .el-input__icon {
+        line-height: 19px;
+      }
+
+      .el-select .el-input .el-select__caret {
+        font-size: 12px;
+      }
+    }
+
+    #option_btn_box {
+      .el-checkbox__inner::after {
+        top: 0;
+      }
+
+      .el-checkbox__inner {
+        width: 12px;
+        height: 12px;
+      }
+    }
+
+    // 复写标签页样式
+    #part_tabs_box {
+      .el-tabs__item {
+        transition: all 0.5s;
+        height: 27px;
+        line-height: 27px;
+        font-size: 14px;
+        font-family: MicrosoftYaHei;
+        border-radius: 4px 4px 0 0;
+        border: solid 1px rgba(153, 157, 165, 0.64);
+
+        &:hover {
+          color: rgb(138, 137, 137);
+        }
+      }
+
+      .el-tabs__item.is-active {
+        background-image: linear-gradient(0deg, #f58500 86%, #ff990e 100%),
+          linear-gradient(#999da5, #999da5);
+        color: white;
+      }
+
+      .el-tabs--card>.el-tabs__header .el-tabs__item.is-active {
+        border-bottom: none;
+      }
+
+      .el-tabs--card>.el-tabs__header .el-tabs__nav {
+        border-bottom: 1px solid #dfe4ed;
+      }
+
+      .el-tabs--card>.el-tabs__header {
+        border-bottom: none;
+      }
+
+      .el-tabs {
+        width: 80%;
+        margin-bottom: 3px;
+      }
+
+      .el-tabs__header {
+        margin: 0;
+      }
+
+      .el-tabs__nav-next,
+      .el-tabs__nav-prev {
+        line-height: 30px;
+      }
+
+      // 复写tab 操作按钮样式
+      .el-button--success:active {
+        background: #11b95c !important;
+        border-color: #11b95c;
+        color: #fff;
+        outline: none;
+      }
+
+      .el-button--primary:active {
+        background: #3a8ee6 !important;
+      }
+    }
+
+    #part_info {
+      .el-input--mini .el-input__inner {
+        height: 24px;
+        line-height: 24px;
+        border: none;
+        background: transparent;
+      }
+    }
+
+    // 复写表格
+    #proc_table {
+      tbody {
+        background-color: #ececec;
+      }
+
+      .el-table__body-wrapper {
+        border-radius: 4px;
+        background: #fafafa;
+      }
+
+      .el-table {
+        background-color: transparent;
+      }
+
+      .el-table th.is-leaf,
+      .el-table td {
+        border-bottom: none;
+      }
+
+      .el-table::before,
+      .el-table--group::after,
+      .el-table--border::after {
+        content: "";
+        position: absolute;
+        background-color: transparent;
+        z-index: 1;
+      }
+
+      .el-table tr {
+        height: 21px;
+        line-height: 21px;
+        background-color: transparent;
+      }
+
+      .el-table th {
+        background-color: #999da5;
+        color: #fff;
+      }
+
+      .el-table th>.cell {
+        border-radius: 2px;
+        border: solid 1px rgba(0, 0, 0, 0.15);
+      }
+
+      .el-table--mini th,
+      .el-table--mini td {
+        padding: 0;
+      }
+
+      .el-table-column--selection .cell {
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+
+      .el-table__row--striped {
+        background: #ececec;
+      }
+
+      .el-checkbox__inner {
+        width: 12px;
+        height: 12px;
+      }
+
+      // 没有数据时显示文字颜色
+      .el-table__empty-text {
+        color: #888;
+      }
+
+      // 滚动条所影响样式
+      .el-table__body,
+      .el-table__footer {
+        // width: calc(100% - 3px) !important;
+      }
+
+      .el-table__header {
+        // width: calc(100% + 17px) !important;
+      }
+
+      .el-table .cell {
+        line-height: 21px;
+        // 表头文字过长省略
+        word-break: keep-all;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+
+    // 复写表格内部下拉框
+    #table {
+      .el-input {
+        top: 1px;
+      }
+
+      .el-input--mini {
+
+        // width: calc(100% - 20px);
+        .el-input__inner {
+          height: 18px !important;
+          line-height: 18px !important;
+        }
+
+        .el-input__icon {
+          height: 21px;
+          line-height: 21px;
+          width: 10px;
+        }
+      }
+
+      .el-input--suffix .el-input__inner {
+        padding-right: 20px;
+        height: 18px !important;
+        line-height: 18px !important;
+      }
+
+      // 多选显示的标签样式
+      .el-select .el-tag {
+        margin: 0px 0px 0px 5px;
+      }
+
+      .el-tag--mini {
+        height: 14px;
+        line-height: 14px;
+      }
+
+      .el-select__tags {
+        flex-wrap: unset;
+        overflow: hidden;
+      }
+
+      .el-select__tags-text {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+    }
+
+    /*
+        上下套用注意输入框边框和背景的需要，外部表格使用带边框背景的id，
+        内部可以使用不带边框背景的id，不会出错！
+   */
+    // 无边框背景输入/下拉
+    #none_bg_bor_sel {
+      .el-input--mini .el-input__inner {
+        height: 18px;
+        line-height: 18px;
+        border: none !important;
+        background: none !important;
+        padding: 0 5px;
+      }
+
+      .el-input__suffix {
+        top: 1px;
+      }
+
+      .el-input--mini .el-input__icon {
+        line-height: 20px;
+      }
+
+      .el-select .el-input .el-select__caret {
+        font-size: 12px;
+      }
+    }
+
+    // 带边框输入/下拉
+    #none_bg_sel {
+      .el-input--mini .el-input__inner {
+        height: 18px;
+        line-height: 18px;
+      }
+
+      .el-input__suffix {
+        top: 1px;
+      }
+
+      .el-input--mini .el-input__icon {
+        line-height: 20px;
+      }
+
+      .el-select .el-input .el-select__caret {
+        font-size: 12px;
+      }
+    }
+
+    #nor_slot_input {
+      .el-input--mini .el-input__inner {
+        height: 18px;
+        line-height: 18px;
+        padding-left: 18px !important;
+      }
+
+      .el-input__prefix {
+        height: 18px;
+        line-height: 18px;
+      }
+
+      .el-input__suffix {
+        height: 18px;
+        line-height: 18px;
+      }
+    }
+
+    // 裁切第一个勾选框
+    #cut_check {
+      .el-checkbox {
+        margin-left: -9px;
+      }
+    }
+  }
+}
+
+// 下拉容器不在当前页面body内
+.w250 {
+  width: 250px;
+}
+
+.w100 {
+  width: 100px;
+}
+
+.double_select_container {
+  .el-select-dropdown__list>div+li {
+    margin-top: 30px;
+  }
+
+  .el-select-dropdown__item {
+    font-size: 12px;
+    height: 22px;
+    line-height: 22px;
+  }
+
+  // 垂直滚动条调整
+  .el-scrollbar__bar.is-vertical {
+    top: 32px;
+  }
+}
+
+.part_info_item {
+  .el-checkbox__label {
+    font-size: 12px;
+    color: #89898a;
+  }
+}
+
+#check_bind {
+  .el-checkbox__input {
+    top: 2px;
+  }
+}
+
+.part_info_item_input {
+  .el-input__inner {
+    padding: 0 5px;
+  }
+}
+
+.archive_Code {
+  .el-input__inner {
+    border: none;
+  }
+}
+
+
+#corrugateHeight .el-input--small .el-input__inner {
+  height: 24px;
+  line-height: 24px;
+  background-color: transparent;
+  border: none;
+  width: 150px;
+}
+
+#corrugateHeight .el-input--mini .el-input__inner {
+  height: 24px;
+  line-height: 24px;
+  background-color: transparent;
+  border: none;
+  width: 150px;
+}
+
+#corrugateHeight .el-input .el-select__caret {
+  line-height: 24px;
+}
+
+#CorrugateNumber {
+  line-height: 24px;
+  display: flex;
+  width: 250px;
+}
+
+#CorrugateNumber .el-input--mini .el-input__inner {
+  height: 24px;
+  line-height: 24px;
+  background-color: transparent;
+  border: none;
+  width: 150px;
+}
+
+#CorrugateSize {
+  line-height: 24px;
+  display: flex;
+  width: 250px;
+}
+
+#CorrugateSize .el-input--mini .el-input__inner {
+  height: 24px;
+  line-height: 24px;
+  background-color: transparent;
+  border: none;
+  width: 100px;
+}
+.CorrugationTable .el-select__caret {
+  height: 18px;
+  line-height: 18px;
+  width: 10px;
+}

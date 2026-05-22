@@ -1,0 +1,101 @@
+.production_container {
+  ::v-deep .title_select {
+    .option_head {
+      .option {
+        .el-select .el-input .el-select__caret {
+          font-size: 0.14rem;
+        }
+
+        .el-input--mini .el-input__icon {
+          line-height: 0.28rem;
+        }
+
+        .center_input {
+          .el-input__inner {
+            text-align: center;
+          }
+        }
+
+        .el-input__inner {
+          background-color: transparent;
+          border: none;
+          color: #fff;
+          height: 0.28rem;
+          line-height: 0.28rem;
+          font-size: 0.14rem;
+        }
+
+        // 输入框placeholder文字颜色改变
+        input::-webkit-input-placeholder {
+          color: #fff;
+        }
+
+        input::-moz-input-placeholder {
+          color: #fff;
+        }
+
+        input::-ms-input-placeholder {
+          color: #fff;
+        }
+      }
+    }
+
+    // 进度条
+    .progress {
+      .el-progress-bar__outer {
+        background-color: #a7a7a7;
+      }
+    }
+
+    .el-pagination button:disabled {
+      background-color: transparent;
+    }
+
+    .el-pagination .btn-prev,
+    .el-pagination .btn-next {
+      background-color: transparent;
+    }
+
+    .el-pager {
+      li {
+        background: transparent;
+      }
+    }
+
+    // 分页样式
+  }
+
+  #none_bg_bor_sel {
+    .el-input--mini .el-input__inner {
+      height: 0.22rem;
+      line-height: 0.22rem;
+      border: none !important;
+      background: none !important;
+    }
+
+    .el-input__suffix {
+      top: 0.01rem;
+    }
+
+    .el-input--mini .el-input__icon {
+      line-height: 0.2rem;
+    }
+
+    .el-select .el-input .el-select__caret {
+      font-size: 0.12rem;
+    }
+  }
+
+  #none_bg_bor_textarea {
+    .el-textarea__inner:hover {
+      border: none;
+    }
+
+    .el-textarea__inner {
+      border: none;
+      background-color: none;
+      padding: 0px 0.05rem;
+      font-size: 0.14rem;
+    }
+  }
+}

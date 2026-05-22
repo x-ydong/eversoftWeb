@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="renderer" content="webkit" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <link rel="icon" href="<%= BASE_URL %>favicon.ico" />
+  
+  <!-- luckysheet CSS 已屏蔽 -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/luckysheet/dist/plugins/css/pluginsCss.css" />
+  <link rel="stylesheet" href="luckysheet/css/pluginsCss.css" /> -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/luckysheet/dist/plugins/plugins.css" />
+  <link rel="stylesheet" href="luckysheet/css/plugins.css" /> -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/luckysheet/dist/css/luckysheet.css" />
+  <link rel="stylesheet" href="luckysheet/css/luckysheet.css" /> -->
+  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/luckysheet/dist/assets/iconfont/iconfont.css" />
+  <link rel="stylesheet" href="luckysheet/css/iconfont.css" /> -->
+
+
+  <!-- luckysheet JS 已屏蔽 -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/luckysheet/dist/plugins/js/plugin.js"></script>
+  <script src="luckysheet/js/plugin.js"></script> -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/luckysheet/dist/luckysheet.umd.js"></script>
+  <script src="luckysheet/js/luckysheet.umd.js"></script>
+  <script src="luckysheet/js/hook-exec.js"></script> -->
+  
+  <!-- 使用本地 ECharts 版本 -->
+  <script src="luckysheet/js/echarts.min.js"></script>
+  <script>
+    if (typeof echarts === 'undefined') {
+      console.error('ECharts 未正确加载');
+    }
+  </script>
+  
+  <!-- chartmix 已屏蔽 -->
+  <!-- <script src="luckysheet/js/chartmix.umd.min.js"></script> -->
+  
+  <title>
+    <%= webpackConfig.name %>
+  </title>
+</head>
+<style>
+  .el-table thead {
+    color: #686a6c !important;
+  }
+
+  .el-table--small {
+    font-size: 14px !important;
+    color: #424446 !important;
+  }
+
+  .schedule .el-table__expanded-cell {
+    padding: 0 !important;
+  }
+
+  .schedule .el-table__expanded-cell>div {
+    border: 0;
+  }
+</style>
+
+<body>
+  <div id="app"></div>
+  <script src="./config.js"></script>
+  <script src="./水量管理.js"></script>
+  <script src="./电量管理.js"></script>
+  <script src="./气量管理.js"></script>
+  <!-- built files will be auto injected -->
+</body>
+
+</html>

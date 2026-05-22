@@ -1,0 +1,15 @@
+<svg width="76" height="76" viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="75.7832" height="75.7832" rx="4" fill="#CE7424"/>
+<rect x="33.9199" y="33.9199" width="21" height="7" rx="2" transform="rotate(-180 33.9199 33.9199)" fill="white"/>
+<rect x="26.9199" y="33.9199" width="21" height="7" rx="2" transform="rotate(-90 26.9199 33.9199)" fill="white"/>
+<rect x="27.9707" y="32.9199" width="24" height="7" rx="2" transform="rotate(-135 27.9707 32.9199)" fill="white"/>
+<rect x="41" y="42" width="21" height="7" rx="2" fill="white"/>
+<rect x="48" y="42" width="21" height="7" rx="2" transform="rotate(90 48 42)" fill="white"/>
+<rect x="46.9492" y="43" width="24" height="7" rx="2" transform="rotate(45 46.9492 43)" fill="white"/>
+<rect x="41" y="33.9199" width="21" height="7" rx="2" transform="rotate(-90 41 33.9199)" fill="white"/>
+<rect x="41" y="26.9199" width="21" height="7" rx="2" fill="white"/>
+<rect x="42" y="27.9707" width="24" height="7" rx="2" transform="rotate(-45 42 27.9707)" fill="white"/>
+<rect x="33.9199" y="42" width="21" height="7" rx="2" transform="rotate(90 33.9199 42)" fill="white"/>
+<rect x="33.9199" y="49" width="21" height="7" rx="2" transform="rotate(-180 33.9199 49)" fill="white"/>
+<rect x="32.9199" y="47.9492" width="24" height="7" rx="2" transform="rotate(135 32.9199 47.9492)" fill="white"/>
+</svg>

@@ -1,0 +1,59 @@
+.color_option_head {
+  padding-right: 0.1rem;
+  width: 100%;
+  height: 0.36rem;
+  background-color: #5479bd;
+  border-radius: 4px;
+  line-height: 0.36rem;
+  display: flex;
+  justify-content: space-between;
+  .left_head {
+    display: flex;
+    min-width: 151px;
+    padding: 0 0.15rem;
+    font-size: 0.2rem;
+    color: #fff;
+  }
+  .rigth_head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 0;
+    .title_label {
+      background-color: #094ba9;
+      font-size: 0.14rem;
+      height: 0.28rem;
+      line-height: 0.26rem;
+      color: #ffffff;
+      padding: 0 0.15rem;
+      border-radius: 0.14rem;
+      text-align: center;
+      cursor: pointer;
+    }
+    .border_label {
+      min-width: 0.95rem;
+      background-color: #5479bd;
+      border: 1px solid #094ba9;
+    }
+    .option_input {
+      width: 1.5rem;
+      background-color: #888;
+      border-radius: 0.15rem;
+      height: 0.3rem;
+      line-height: 0.28rem;
+      ::v-deep.el-input .el-input__inner {
+        border: none;
+        border-radius: 14px;
+        color: #ffffff;
+        background-color: #1b4dac;
+        height: 0.28rem;
+        line-height: 0.26rem;
+        font-size: 0.14rem;
+      }
+      ::v-deep.el-input__suffix {
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+}

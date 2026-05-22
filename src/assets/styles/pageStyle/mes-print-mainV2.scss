@@ -1,0 +1,280 @@
+.production_container {
+  padding: 0.2rem 0.2rem 0px 0.2rem;
+  height: 100%;
+  min-width: 1380px;
+  background-color: #ededed;
+
+  // 顶部样式
+  header {
+    width: 100%;
+    height: 0.42rem;
+    display: flex;
+
+    .logo_box {
+      width: 4.5rem;
+      height: 100%;
+      background-repeat: no-repeat;
+      background-position-y: center;
+      background-size: contain;
+    }
+
+    .option_btn {
+      width: calc(100% - 5.1rem);
+      margin-left: 0.6rem;
+      display: flex;
+      justify-content: space-between;
+
+      .tabs {
+        display: flex;
+        justify-content: space-between;
+        margin-right: 1rem;
+
+        .tabs_item {
+          margin-right: 0.06rem;
+          width: 0.9rem;
+          height: 0.42rem;
+          line-height: 0.4rem;
+          color: #ffffff;
+          background-color: #a8a8a8;
+          border-radius: 0.03rem;
+          border: 1px solid #878787;
+          text-align: center;
+          font-family: SimSun;
+          font-size: 0.16rem;
+          font-weight: bold;
+          cursor: pointer;
+        }
+
+        .tabs_itemActive {
+          background-color: #e68213;
+          border-color: #e68213;
+        }
+      }
+
+      .statis_data {
+        display: flex;
+        justify-content: space-between;
+
+        .statis_item {
+          margin-right: 0.06rem;
+          height: 0.42rem;
+          background-image: linear-gradient(#cfddf4, #cfddf4),
+            linear-gradient(#ebeef5, #ebeef5);
+          border-radius: 0.03rem;
+          border: 1px solid #9ab8ea;
+          text-align: center;
+          padding: 0.01rem 0.06rem;
+          font-family: SimSun;
+          font-size: 0.16rem;
+          font-weight: bold;
+          color: #517abe;
+          line-height: 0.38rem;
+          cursor: pointer;
+
+          &.error_state {
+            border: 1px solid #f41717;
+            background-image: linear-gradient(#f89d9d, #f89d9d),
+              linear-gradient(#f56868, #f56868);
+
+            color: #f41717;
+          }
+        }
+      }
+
+      .time_box {
+        display: flex;
+        align-items: flex-end;
+
+        .environment {
+          margin-right: 0.15rem;
+          font-size: 0.14rem;
+
+          span {
+            color: #5983c8;
+          }
+        }
+
+        .date {
+          display: flex;
+
+          .time {
+            margin-right: 0.15rem;
+            width: 1.08rem;
+            height: 0.44rem;
+            font-size: 0.44rem;
+            font-family: Arial-BoldMT;
+          }
+
+          .date_week {
+            .week {
+              font-size: 0.14rem;
+              height: 0.22rem;
+              line-height: 0.3rem;
+              text-align: right;
+            }
+
+            .rq {
+              font-size: 0.14rem;
+              line-height: 0.3rem;
+              height: 0.22rem;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // 中央主体部分样式
+  .main_container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.2rem;
+    width: 100%;
+    height: calc(100vh - 1.2rem);
+    background-color: #dddddd;
+    border-radius: 5px;
+
+
+    ::v-deep .title_select {
+      overflow: hidden;
+      min-width: 9.3rem;
+      width: 100%;
+      height: 100%;
+      background-color: #dddddd;
+      padding: 0.02rem;
+
+      .option_head {
+        padding-right: 0.1rem;
+        width: 100%;
+        height: 0.36rem;
+        background-color: #aaaaaa;
+        border-radius: 4px;
+        line-height: 0.36rem;
+        display: flex;
+        justify-content: space-between;
+
+        .num_box {
+          display: flex;
+          min-width: 151px;
+          padding: 0 0.15rem;
+          font-size: 0.2rem;
+          color: #fff;
+
+          .artisanHistory {
+            margin-left: 0.3rem;
+            padding: 0.04rem;
+            box-sizing: border-box;
+            display: flex;
+            cursor: pointer;
+
+            span {
+              display: flex;
+              padding: 0 0.16rem;
+              align-items: center;
+              background-color: #858585;
+              border-radius: 0.15rem;
+              font-size: 0.16rem;
+            }
+          }
+
+          span {
+            font-size: 0.18rem;
+          }
+        }
+
+        .option {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          line-height: 0;
+
+          .search-box {
+            font-size: 0.12rem;
+            padding: 0.02rem;
+
+            .el-input {
+              ::v-deep .el-input__inner {
+                border-top-left-radius: 0.15rem;
+                border-bottom-left-radius: 0.15rem;
+                background-color: #888888;
+                height: 0.27rem;
+                line-height: 0.27rem;
+                font-size: 0.13rem !important;
+              }
+
+              ::v-deep .el-input-group__append {
+                border-top-right-radius: 0.15rem;
+                border-bottom-right-radius: 0.15rem;
+                background-color: #888888;
+                border: none;
+                border-left: 1px solid #ccc;
+                color: #fff;
+              }
+            }
+          }
+
+          .select_width {
+            width: 1.8rem !important;
+
+            @media screen and (max-width: 1680px) {
+              width: 1.8rem !important;
+            }
+          }
+
+          .option_input {
+            width: 0.85rem;
+
+            @media screen and (max-width: 1680px) {
+              width: 1.5rem;
+            }
+
+            background-color: #888888;
+            border-radius: 0.15rem;
+            height: 0.3rem;
+            line-height: 0.28rem;
+            flex-shrink: 0;
+
+          }
+
+          >.el-button i {
+            font-size: 0.18rem;
+            color: #fff;
+
+            &:hover {
+              color: turquoise;
+            }
+
+            &:active {
+              color: rgb(56, 194, 180);
+            }
+          }
+        }
+
+        .rigth_head {
+          .option_input {
+            background-color: #134eaa;
+          }
+        }
+      }
+    }
+  }
+
+  // 底部样式
+  footer {
+    height: 0.38rem;
+    padding: 0 0.05rem;
+    align-items: flex-end;
+    justify-content: center;
+
+    .bottom_text {
+      color: #666666;
+      height: 0.28rem;
+      line-height: 0.28rem;
+      font-size: 0.14rem;
+
+      span {
+        font-weight: bold;
+      }
+    }
+  }
+}

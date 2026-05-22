@@ -1,0 +1,102 @@
+{
+	"任务": {
+		"总数": 80,
+		"内容": [{
+			"单号": "W2023112010",
+			"名称": "精益包装盒",
+			"工序": "面纸/印刷",
+			"数量": 10000
+		}]
+	},
+	"保障": [{
+		"名称": "项目",
+		"日期": "2023/11/28",
+		"项目": "检查机器、清扫、加油"
+	}],
+	"能耗分析": {
+		"X轴": ["01", "02", "03", "04", "05", "06", "07"],
+		"Y轴": [{
+			"name": "能耗分析",
+			"data": [10, 30, 20, 40, 50, 80, 60]
+		}]
+	},
+	"效率指数": {
+		"X轴": ["周一", "周二", "周三", "周四", "周五", "周六", "周日"],
+		"Y轴": [{
+				"name": "OEE",
+				"type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+				"data": [35, 8, 25, 37, 4, 20, 36],
+				"itemStyle": { "color": "#3491FA" },
+				"legendShape": "circle"
+			},
+			{
+				"name": "EA",
+				"type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+				"data": [70, 40, 65, 100, 44, 68, 48],
+				"itemStyle": { "color": "#722ED1" },
+				"legendShape": "circle"
+			},
+			{
+				"name": "EP",
+				"type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+				"data": [100, 80, 95, 150, 112, 132, 24],
+				"itemStyle": { "color": "#F7BA1E" },
+				"legendShape": "circle"
+			},
+			{
+				"name": "QP",
+				"type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+				"data": [55, 43, 12, 35, 99, 70, 56],
+				"itemStyle": { "color": "#477FFF" },
+				"legendShape": "circle"
+			},
+			{
+				"name": "TEEP",
+				"type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+				"data": [12, 34, 32, 67, 84, 34, 87],
+				"itemStyle": { "color": "#14C9C9" },
+				"legendShape": "circle"
+			}
+		]
+	},
+	"计划达成率": {
+		"X轴": ["周一", "周二", "周三", "周四", "周五", "周六", "周日"],
+		"Y轴":[
+            {
+              "name": "计划工时利用率",
+			  "type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+              "data": [35, 8, 25, 37, 4, 20, 36],
+              "legendShape": "circle"
+            },
+            {
+              "name": "实际工时利用率",
+			  "type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+              "data": [70, 40, 65, 100, 44, 68, 48],
+              "legendShape": "circle"
+            },
+            {
+              "name": "计划达成率",
+			  "type": "line",
+				"stack": "Total",
+				"symbol": "circle",
+              "data": [100, 80, 95, 12, 56, 87, 24],
+              "legendShape": "circle"
+            }
+          ]
+	}
+
+}
